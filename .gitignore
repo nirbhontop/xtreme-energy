@@ -8,8 +8,11 @@ qa/
 .taste-skill/
 hallmark-scratch/
 hairline/
+.vercel/
 
 # Editor / OS
 .DS_Store
 Thumbs.db
 *.log
+
+.vercel

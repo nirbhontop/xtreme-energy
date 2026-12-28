@@ -5,6 +5,7 @@ A single-page marketing site concept for Xtreme Energy Drink in Nepal, built as 
 > **Not the official website.** This project is unofficial and fan-made. It is not affiliated with, sponsored by, or endorsed by Agro Thai Foods Pvt. Ltd. (ATF) or Xtreme Energy Drink. Brand names, can artwork and logos belong to their respective owners. For official product information, visit [xtreme-energy-drink.com](https://www.xtreme-energy-drink.com/).
 
 Built by **Nirbhaya Shiwakoti**
+- Live: [xtreme-energy.vercel.app](https://xtreme-energy.vercel.app/)
 - GitHub: [github.com/nirbhontop](https://github.com/nirbhontop)
 - Email: [nirbhayashiwakoti19@gmail.com](mailto:nirbhayashiwakoti19@gmail.com)
 
