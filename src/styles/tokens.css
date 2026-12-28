@@ -1,0 +1,283 @@
+/* Hallmark · shape: Can-stage poster · genre: atmospheric · theme: custom · job: buy · idea: "A royal-blue night where one steel can and six color fields carry Nepal's Xtreme." · vibe: "royal-blue night, molten orange, cold metal" · paper: oklch(18.5% 0.053 264.8) · accent: oklch(68.2% 0.211 37.7) · display: Barlow Condensed · body: Instrument Sans Variable · hero: Classic can on a lit plinth with a molten sun disc and XTREME wall word, copy left · nav: wordmark, three links, one Find a can action, mobile panel · footer: mast with advisory, maker, links · imagery: official Xtreme can art plus vector orange and ice props · signature: oversized XTREME wall word framing the Classic can on a warm-lit plinth · axes: mid/grotesk-heavy/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: E, six flavor fields risked turning into a theme park; one stage swaps color field, can art and name in place. */
+@property --stage-bg {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(43% 0.185 264);
+}
+@property --stage-bg-2 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(25% 0.115 266);
+}
+@property --stage-disc {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(78% 0.16 55);
+}
+@property --stage-blob {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(23% 0.11 266);
+}
+@property --stage-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(96.5% 0.018 86);
+}
+@property --stage-ink-2 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(90% 0.022 88);
+}
+@property --stage-muted {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(86% 0.03 264);
+}
+@property --stage-rule {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(96.5% 0.018 86 / 0.26);
+}
+@property --stage-accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(76% 0.17 52);
+}
+@property --stage-accent-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(20% 0.04 44);
+}
+:root {
+  color-scheme: dark;
+
+  /* Stage */
+  --color-paper: oklch(18.5% 0.053 264.8);
+  --color-paper-deep: oklch(15.6% 0.042 266.4);
+  --color-paper-2: oklch(21.7% 0.062 263.3);
+  --color-paper-3: oklch(27.3% 0.089 262.8);
+  --color-royal: oklch(34.5% 0.127 262.8);
+  --color-royal-bright: oklch(44.3% 0.186 264);
+
+  /* Ink and metal */
+  --color-ink: oklch(95.3% 0.016 86.4);
+  --color-ink-soft: oklch(87.1% 0.017 88);
+  --color-silver: oklch(85.6% 0.02 263);
+  --color-muted: oklch(71.8% 0.042 266.4);
+  --color-muted-cool: oklch(76.9% 0.044 266.2);
+
+  /* Signal */
+  --color-accent: oklch(68.2% 0.211 37.7);
+  --color-accent-hot: oklch(74% 0.18 43);
+  --color-accent-deep: oklch(52% 0.16 38);
+  --color-accent-ink: oklch(17.5% 0.029 44.2);
+  --color-focus: oklch(75.3% 0.157 43.4);
+  --color-accent-soft: oklch(68.2% 0.211 37.7 / 0.22);
+
+  /* Light paper */
+  --color-cream: oklch(95.9% 0.013 86.8);
+  --color-cream-2: oklch(91% 0.022 80.7);
+  --color-navy: oklch(18.5% 0.053 264.8);
+  --color-navy-2: oklch(31.9% 0.083 261.1);
+  --color-navy-muted: oklch(44% 0.055 264);
+  --color-rule-light: oklch(18.5% 0.053 264.8 / 0.15);
+
+  /* Lines and fields */
+  --color-rule: oklch(95.3% 0.016 86.4 / 0.15);
+  --color-rule-strong: oklch(95.3% 0.016 86.4 / 0.3);
+  --color-plinth-light: oklch(52% 0.08 264);
+  --color-plinth-mid: oklch(29% 0.08 264);
+  --color-plinth-dark: oklch(14% 0.04 265);
+  --color-hairline-plate: oklch(18.5% 0.053 264.8);
+  --color-hairline-hi: oklch(68.2% 0.211 37.7);
+  --color-hairline-edge: oklch(87.1% 0.017 88);
+  --color-hairline-mid: oklch(58% 0.045 264);
+  --color-hairline-lo: oklch(36% 0.05 264);
+
+  --field-hero:
+    radial-gradient(56% 62% at 74% 52%, color-mix(in oklab, var(--color-accent) 34%, transparent) 0%, transparent 72%),
+    radial-gradient(54% 68% at 12% 26%, color-mix(in oklab, var(--color-royal-bright) 36%, transparent) 0%, transparent 72%),
+    linear-gradient(138deg, var(--color-paper-deep) 0%, var(--color-paper) 46%, var(--color-royal) 100%);
+  --field-sun: linear-gradient(152deg, oklch(80% 0.14 62) 0%, var(--color-accent) 44%, var(--color-accent-deep) 100%);
+  --field-flavor-disc: linear-gradient(155deg, var(--stage-disc) 0%, var(--stage-bg) 100%);
+  --field-plinth: radial-gradient(ellipse at 50% 24%, color-mix(in oklab, var(--stage-ink) 26%, var(--stage-disc)) 0%, var(--stage-disc) 34%, var(--stage-bg-2) 76%);
+  --field-plinth-side: linear-gradient(180deg, var(--stage-bg) 0%, var(--color-paper-deep) 100%);
+  --field-cream: linear-gradient(180deg, var(--color-cream) 0%, var(--color-cream) 100%);
+  --field-advisory: linear-gradient(120deg, var(--color-paper-2) 0%, var(--color-paper) 100%);
+
+  /* Type */
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Instrument Sans Variable", "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, "SF Mono", Consolas, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-title: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem);
+  --text-display-s: clamp(2.75rem, 2rem + 3.4vw, 4.75rem);
+  --text-display: clamp(3.25rem, 2.2rem + 5vw, 6.75rem);
+  --text-display-xl: clamp(4rem, 2.4rem + 6.8vw, 8.5rem);
+  --text-section: clamp(2.9rem, 2rem + 3.9vw, 5.5rem);
+  --text-lead: clamp(1.0625rem, 0.95rem + 0.45vw, 1.3125rem);
+  --tracking-display: 0.005em;
+  --tracking-tight: -0.01em;
+
+  /* Space */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 80px;
+  --space-5xl: 96px;
+  --space-6xl: 128px;
+  --space-7xl: 160px;
+  --space-8xl: 192px;
+
+  /* Shape and rhythm */
+  --container: 1440px;
+  --gutter: clamp(20px, 5vw, 76px);
+  --gap-columns: clamp(24px, 4vw, 56px);
+  --section-gap: clamp(88px, 8vw, 136px);
+  --section-gap-s: clamp(64px, 6vw, 96px);
+  --radius-control: 8px;
+  --radius-inner: 12px;
+  --radius-card: 16px;
+  --radius-stage: 24px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: 0 16px 40px oklch(8% 0.02 265 / 0.35);
+  --color-mask: oklch(5% 0 0);
+  --color-shadow-deep: oklch(8% 0.02 265 / 0.55);
+  --color-shadow-prop: oklch(8% 0.02 265 / 0.5);
+  --color-glow-orange: oklch(68.2% 0.211 37.7 / 0.12);
+  --color-can-drop: oklch(10% 0.03 264 / 0.46);
+  --color-can-ground: oklch(10% 0.03 264 / 0.5);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur-base: 280ms;
+  --dur-long: 440ms;
+
+  /* Layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-nav: 300;
+
+  /* Flavor stages */
+  --stage-bg: oklch(43% 0.185 264);
+  --stage-bg-2: oklch(25% 0.115 266);
+  --stage-disc: oklch(78% 0.16 55);
+  --stage-blob: oklch(23% 0.11 266);
+  --stage-ink: oklch(96.5% 0.018 86);
+  --stage-ink-2: oklch(90% 0.022 88);
+  --stage-muted: oklch(86% 0.03 264);
+  --stage-rule: oklch(96.5% 0.018 86 / 0.26);
+  --stage-accent: oklch(76% 0.17 52);
+  --stage-accent-ink: oklch(20% 0.04 44);
+}
+
+[data-flavor="classic"] {
+  --stage-bg: oklch(43% 0.185 264);
+  --stage-bg-2: oklch(25% 0.115 266);
+  --stage-disc: oklch(78% 0.16 55);
+  --stage-blob: oklch(23% 0.11 266);
+  --stage-ink: oklch(96.5% 0.018 86);
+  --stage-ink-2: oklch(90% 0.022 88);
+  --stage-muted: oklch(86% 0.03 264);
+  --stage-rule: oklch(96.5% 0.018 86 / 0.26);
+  --stage-accent: oklch(76% 0.17 52);
+  --stage-accent-ink: oklch(20% 0.04 44);
+}
+
+[data-flavor="shrek"] {
+  --stage-bg: oklch(45% 0.105 196);
+  --stage-bg-2: oklch(28% 0.07 205);
+  --stage-disc: oklch(86% 0.18 122);
+  --stage-blob: oklch(27% 0.07 204);
+  --stage-ink: oklch(97% 0.02 110);
+  --stage-ink-2: oklch(91% 0.055 118);
+  --stage-muted: oklch(88% 0.05 170);
+  --stage-rule: oklch(97% 0.02 110 / 0.28);
+  --stage-accent: oklch(86% 0.2 122);
+  --stage-accent-ink: oklch(22% 0.05 160);
+}
+
+[data-flavor="rasp"] {
+  --stage-bg: oklch(47% 0.2 352);
+  --stage-bg-2: oklch(28% 0.12 340);
+  --stage-disc: oklch(83% 0.14 355);
+  --stage-blob: oklch(29% 0.13 340);
+  --stage-ink: oklch(97.5% 0.016 355);
+  --stage-ink-2: oklch(92% 0.04 353);
+  --stage-muted: oklch(86% 0.05 350);
+  --stage-rule: oklch(97.5% 0.016 355 / 0.28);
+  --stage-accent: oklch(86% 0.12 352);
+  --stage-accent-ink: oklch(25% 0.08 345);
+}
+
+[data-flavor="green"] {
+  --stage-bg: oklch(47% 0.15 142);
+  --stage-bg-2: oklch(28% 0.085 152);
+  --stage-disc: oklch(89% 0.19 118);
+  --stage-blob: oklch(29% 0.09 152);
+  --stage-ink: oklch(97.5% 0.035 104);
+  --stage-ink-2: oklch(92% 0.06 112);
+  --stage-muted: oklch(90% 0.06 125);
+  --stage-rule: oklch(97.5% 0.035 104 / 0.28);
+  --stage-accent: oklch(88% 0.19 120);
+  --stage-accent-ink: oklch(23% 0.05 150);
+}
+
+[data-flavor="tropical"] {
+  --stage-bg: oklch(70% 0.18 52);
+  --stage-bg-2: oklch(65% 0.185 46);
+  --stage-disc: oklch(91% 0.14 88);
+  --stage-blob: oklch(61% 0.19 42);
+  --stage-ink: oklch(18% 0.04 36);
+  --stage-ink-2: oklch(23% 0.055 37);
+  --stage-muted: oklch(26% 0.06 37);
+  --stage-rule: oklch(18% 0.04 36 / 0.3);
+  --stage-accent: oklch(93% 0.045 85);
+  --stage-accent-ink: oklch(22% 0.045 38);
+}
+
+[data-flavor="light"] {
+  --stage-bg: oklch(89% 0.055 232);
+  --stage-bg-2: oklch(80% 0.085 245);
+  --stage-disc: oklch(98% 0.03 225);
+  --stage-blob: oklch(76% 0.1 244);
+  --stage-ink: oklch(22% 0.075 264);
+  --stage-ink-2: oklch(31% 0.08 262);
+  --stage-muted: oklch(36% 0.07 262);
+  --stage-rule: oklch(22% 0.075 264 / 0.24);
+  --stage-accent: oklch(58% 0.19 38);
+  --stage-accent-ink: oklch(20% 0.04 40);
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --section-gap: 96px;
+    --section-gap-s: 72px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 20px;
+    --section-gap: 80px;
+    --section-gap-s: 64px;
+  }
+}

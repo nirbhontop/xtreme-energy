@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local QA and design-tool scratch
+qa/
+.hallmark/
+.taste-skill/
+hallmark-scratch/
+hairline/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log

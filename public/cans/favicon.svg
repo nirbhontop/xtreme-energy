@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2d2d87;
+        stroke: #000;
+        stroke-width: 1px;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M-7-5H47V37H-7V-5Z"/>
+  <image width="38" height="38" xlink:href="data:img/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAEiklEQVRYhc2YeYiWVRTGf+O4NFOZYAYtZo0tYkmLGiSuZUYNpmWS0mallSlOG0MgNqWRMZVlmtrUhNlYU6NtaCr1R5BIRbsG2eYS2EJBaVTmFkeeC8frfb/55pvPwQc+eO+5933f5z33nOec+5XsWHs2bYy+wFTgXOAJoAHYG1Noa2IXAquAY5ytAtgUL2zXhqS6Ai9FpKYBW1KLPbGzgDqgyyEiNg84xY1rZDtoG2Nik4FJQBNwVJFJ3QSMd+M3gZm5bgjESoHhuh4ul3cqEqmTgUfd+HfgNovvfIiZO59z9pHAy0Xa1qcUXwFV+uiP5cWhKZKB2D7gQ+BfN3cl8B5wWitI3QqMcmMjsxRYDJyvnXkRaJ9F7CGgNzAC+M/NnwO8DZxaAKljgYcjWzVwLTDM2WqBXSliPYDbgfnAN8DEaM3pCtbOLSDVXhnut3Al8AUwx9kalJkHwYi9pQfYwxrl2qpoYR/FYD7ZamvqFQoB3wPjROo42X4F7s16iBFb5MZDRcwC9u5o7VhgLXAVcETG88r1Udc4207gapUgI/eG7PaeX3IRW6hfwHWKq7nAHdF6i7lXRTIFS6ILJD8BFlefazceALbJ3pRFChf8VYoBw1bgMm2xEb4lUudSCWav6FmdFVdXuCxbKu/X6r4mxfCXwCf5ELOsuB7YDHwE3AxU6iHPS2/+dvdZVr0LTNC4I/CCvB3wNTBFhAYpBEbqXbYTu3MRi7sLi4MPVJ62A48AAxULVhEao0wz3Aj0BO53NtPDIfrITsr875SFc6WZOZFqe+zLlgOXAB20jWs011cxVuHW75JXfN01Ty2InlsGHAn81hyplMcCqrWNps5/RXMmtss0l0KDwqJVyOrHapXaKVHdJFlZlZhbrzJ0gwJ9UKHkcjWKn7rU9rgUGKzk+CyaK1VG/iTtapSo9igmsRjdgdeBFcqo8oRHe8tT7yibTwDuAt6XBBWdmBF4DRgtDVqjDqGn5qc7kTaPPgvcA/woW3fV20n5EsvnMFLiSKEaaPXuGY0flKIjcV0oT9VoS+ui55mszGrupfl47D5HytT6D+BJjRc4UqhaXARsEOH+Cc2aqWNbq4gN0AtQHVymNrlMJKYl7tkIXKyCb1vXTdnqy9qd2uqCiHVRAHfQ2JTbSlE/Kbo1fHsy7rWW5nLV3wo1jfuiNY8BYwohZjee6caWhSNUnsYnhDfGDr14CXB81HEELFIjmjexMeoqPE7Udpj9h2ZIBexULX06Y948+Urq0JNFLEtz6l171BJM1bkiYLu7Pk9l7ACPpoh1zSgldkh5vABSATNcB/KPYjagMpaQFDH7sjMSdmu1N7aCGHr5ZF3PU1uFEsOccVJYGJ/nBkTqbAF8NDA7R5y0FBbwq9WUIs/N0ZYOUdd7gMc66tQSbFYX10mXaopEKmCzu65XM/qVYm2/Y7zHdsulJRLEiTrRVKcOpEXGerVSs+TRcl8rx+n/iq1qo7/V30ZbEuJ4KGHbOTYQKxOhP1UXN7QhkSTaSeRW6w+PgYcDKYMRs07TCq6J6s+HAScA/gdc+fundXCZwgAAAABJRU5ErkJggg=="/>
+</svg>

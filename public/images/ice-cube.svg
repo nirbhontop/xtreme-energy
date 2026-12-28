@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="t">
+  <title id="t">Ice cube</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4fbff" stop-opacity="0.94"/>
+      <stop offset="0.5" stop-color="#b9d9f3" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#7aa7d9" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#a8d0ef" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#3c6aa8" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0.2" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6f9cd3" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#274b86" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M34 64 Q34 51 47 50 L114 28 Q126 24 137 30 L163 43 Q175 50 170 63 L162 135 Q161 146 151 151 L85 177 Q73 182 62 175 L39 160 Q30 153 31 142 Z" fill="#9bc5e9" opacity="0.2"/>
+  <path d="M36 61 Q36 51 47 50 L114 29 Q125 26 135 31 L164 45 Q174 50 170 61 L119 88 Q111 92 102 89 L40 66 Q36 64 36 61 Z" fill="url(#top)" stroke="#e8f6ff" stroke-opacity="0.85" stroke-width="2"/>
+  <path d="M36 61 Q36 64 40 67 L101 92 Q110 95 118 91 L169 62 L161 137 Q160 146 151 150 L85 176 Q74 181 63 174 L41 159 Q31 153 32 142 Z" fill="url(#left)"/>
+  <path d="M118 91 Q112 94 104 91 L36 64 L32 142 Q31 153 41 159 L63 174 L75 178 L153 143 Q160 144 161 137 L169 62 Z" fill="url(#right)" opacity="0.78"/>
+  <path d="M119 89 L169 62 L161 137 Q160 146 151 150 L85 176 Q75 180 66 175 L62 174 L151 138 Q157 136 158 130 Z" fill="#1e4077" opacity="0.28"/>
+  <path d="M50 68 L108 90 Q112 92 118 89 L156 68" fill="none" stroke="#f5fcff" stroke-opacity="0.62" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M44 78 L43 138 Q43 148 51 152 L67 162" fill="none" stroke="#e8f6ff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  <path d="M59 58 L112 41 Q120 39 127 42 L147 52" fill="none" stroke="url(#shine)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M111 94 L108 157 Q107 163 101 166" fill="none" stroke="#b9defa" stroke-opacity="0.35" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M131 88 L131 146 Q131 151 126 153" fill="none" stroke="#a5c9ef" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#ffffff" fill-opacity="0.55">
+    <circle cx="74" cy="118" r="3.2"/>
+    <circle cx="92" cy="138" r="2"/>
+    <circle cx="60" cy="96" r="2"/>
+    <circle cx="137" cy="107" r="2.4"/>
+    <circle cx="83" cy="162" r="1.8"/>
+  </g>
+  <path d="M38 70 L38 135" stroke="#ff8a3a" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  <path d="M164 70 L158 130" stroke="#ffb26e" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+</svg>
