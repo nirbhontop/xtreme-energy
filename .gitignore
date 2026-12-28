@@ -2,17 +2,15 @@ node_modules/
 dist/
 *.tsbuildinfo
 
-# Local QA and design-tool scratch
-qa/
-.hallmark/
-.taste-skill/
-hallmark-scratch/
-hairline/
-.vercel/
+# Local QA and design-tool scratch (root only)
+/qa/
+/.hallmark/
+/.taste-skill/
+/hallmark-scratch/
+/hairline/
+/.vercel/
 
 # Editor / OS
 .DS_Store
 Thumbs.db
 *.log
-
-.vercel

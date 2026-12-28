@@ -5,7 +5,7 @@ A single-page marketing site concept for Xtreme Energy Drink in Nepal, built as 
 > **Not the official website.** This project is unofficial and fan-made. It is not affiliated with, sponsored by, or endorsed by Agro Thai Foods Pvt. Ltd. (ATF) or Xtreme Energy Drink. Brand names, can artwork and logos belong to their respective owners. For official product information, visit [xtreme-energy-drink.com](https://www.xtreme-energy-drink.com/).
 
 Built by **Nirbhaya Shiwakoti**
-- Live: [xtreme-energy.vercel.app](https://xtreme-energy.vercel.app/)
+- Live: [xtreme-energy.vercel.app](https://xtreme-energy.vercel.app/) (deployed on Vercel)
 - GitHub: [github.com/nirbhontop](https://github.com/nirbhontop)
 - Email: [nirbhayashiwakoti19@gmail.com](mailto:nirbhayashiwakoti19@gmail.com)
 
@@ -48,6 +48,7 @@ No remote font, image or script CDNs are loaded at runtime.
 Requirements: Node.js 20+ and npm.
 
 ```bash
+git clone https://github.com/nirbhontop/xtreme-energy.git
 cd xtreme-energy
 npm install
 npm run dev      # local development server
@@ -60,6 +61,23 @@ Scripts are defined in `package.json`:
 - `dev` — `vite`
 - `build` — `tsc -b && vite build`
 - `preview` — `vite preview --host 127.0.0.1 --port 4173`
+
+## Deployment
+
+The site is hosted on **Vercel** at <https://xtreme-energy.vercel.app/>.
+
+- Vercel auto-detects the Vite setup; no `vercel.json` is required.
+- Build command: `npm run build`
+- Output directory: `dist`
+- Deployed from this machine with the Vercel CLI:
+
+```bash
+npm install -g vercel
+vercel login
+vercel deploy --prod
+```
+
+The repository's `master` branch is the source of truth. Pushing to GitHub does not automatically redeploy unless the repository is connected to a Vercel project in the dashboard or the CLI deploy command is run again. Local Vercel project metadata (`.vercel/`) and build output (`dist/`) are ignored by Git.
 
 ## Project Structure
 
@@ -112,6 +130,7 @@ xtreme-energy/
   - `34`: the static check does not see `overflow-x: clip` on `html`/`body` in the minified bundle; the rule exists in `src/styles/base.css` and Chrome reports no overflow.
   - `59` reflex: smallest gap between two section blocks measured at 29 px.
 - Taste `look.mjs` — visual pass at 1440, 390, 1024, 768 and 320 px. Remaining review notes: three-line hero headline, a small kicker above a heading, and decorative flavor numbers. These were kept as deliberate editorial choices.
+- Production check — `https://xtreme-energy.vercel.app/` returned HTTP 200 in Chrome with no console errors; scroll reel activated correctly and footer GitHub/email links resolved.
 
 ## Known Limitations
 
@@ -122,5 +141,5 @@ xtreme-energy/
 - Product details come from the brief and may differ from current official packaging or formulations.
 - Only one stockist was verified live; no store locator, pricing or e-commerce functionality exists.
 - Scroll-driven reveal and lineup animations depend on modern CSS scroll-driven animation support (`animation-timeline: view()`). Browsers without it simply show the content without those reveals.
-- The production build is not deployed; it runs through `npm run preview` locally.
+- The production build is deployed to Vercel; `npm run preview` remains available for local verification.
 - Can artwork and brand names remain the property of their respective owners.
